@@ -1,4 +1,4 @@
-# zomato-food_delivery-restaurant-analytics
+
 # 🍽️ Zomato – Food Delivery & Restaurant Analytics
 
 <p align="center">
@@ -88,7 +88,7 @@ The dataset provides restaurant-related information such as:
 
 **Dataset Source:** Kaggle
 
-🔗 Dataset Link: [Add your original Kaggle dataset URL here]
+🔗 Dataset Link:https://www.kaggle.com/datasets/himanshupoddar/zomato-bangalore-restaurants
 
 ---
 
@@ -222,11 +222,6 @@ An interactive Power BI dashboard was developed to present restaurant analytics 
 - Online Order
 - Book Table
 
-### Dashboard Preview
-
-📸 Add your final Power BI dashboard screenshot here.
-
-Suggested image location: `images/zomato_dashboard.png`
 
 ---
 
